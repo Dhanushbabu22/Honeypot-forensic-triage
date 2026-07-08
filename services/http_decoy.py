@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import parse_qs
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from honeypot.common.db import log_event, init_db
+from common.db import log_event, init_db
 
 FAKE_LOGIN_PAGE = b"""<!doctype html><html><head><title>Admin Login</title></head>
 <body><h2>Administrator Login</h2>

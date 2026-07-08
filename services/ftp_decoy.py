@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from honeypot.common.db import log_event, init_db
+from common.db import log_event, init_db
 
 BANNER = b"220 (vsFTPd 3.0.5)\r\n"
 

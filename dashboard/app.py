@@ -11,7 +11,7 @@ from pathlib import Path
 from flask import Flask, jsonify, render_template
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from honeypot.common.db import get_conn, init_db
+from common.db import get_conn, init_db
 
 # Initialize DB on startup
 init_db()
